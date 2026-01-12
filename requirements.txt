@@ -1,0 +1,6 @@
+
+pathway[all]
+pandas
+sentence-transformers
+torch
+tqdm
